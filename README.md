@@ -29,15 +29,15 @@ Each day's move is measured against the volatility a GARCH(1,1) model expected t
 
 | Series | Day | Basket move | Surprise | News that day |
 |---|---|---|---|---|
-| Europe defence | 28 Feb 2022 | +14.4% | 8.9 | Germany's "Zeitenwende" pledge to raise defence spending after the invasion of Ukraine |
+| Europe defence | 28 Feb 2022 | +14.5% | 8.9 | Germany's "Zeitenwende" pledge to raise defence spending after the invasion of Ukraine |
 | US defence | 9 Oct 2023 | +9.2% | 9.6 | First trading day after the 7 October attack on Israel |
-| Europe banks | 24 Jun 2016 | −14.2% | 7.2 | Brexit referendum result |
+| Europe banks | 24 Jun 2016 | −13.8% | 7.2 | Brexit referendum result |
 | US / Europe banks | 9 Nov 2020 | +12.3% / +14.8% | 6.6 / 6.1 | Pfizer vaccine announcement |
-| US chips | 27 Jan 2025 | −14.8% | 7.5 | DeepSeek's low-cost AI model |
-| US chips | 25 May 2023 | +13.1% | 7.6 | Nvidia's AI-driven earnings forecast |
-| Europe chips | 15 Oct 2024 | −11.3% | 6.1 | ASML results released early by mistake |
+| US chips | 27 Jan 2025 | −14.6% | 7.5 | DeepSeek's low-cost AI model |
+| US chips | 25 May 2023 | +13.3% | 7.6 | Nvidia's AI-driven earnings forecast |
+| Europe chips | 15 Oct 2024 | −11.1% | 6.1 | ASML results released early by mistake |
 | Europe energy | 9 Mar 2020 | −19.7% | 11.4 | Saudi–Russia oil price war |
-| US software | 30 May 2024 | −10.3% | 11.8 | Salesforce earnings miss |
+| US software | 30 May 2024 | −10.0% | 11.8 | Salesforce earnings miss |
 
 Why surprise rather than the raw move: STOXX 600 fell 12.2% on 12 March 2020 but scores only 4.0, because the model already expected huge swings that week; its 3.7% fall on 26 November 2021 (the Omicron news) scores 5.8.
 
