@@ -1,0 +1,22 @@
+# Data: NYT terms do not allow redistribution, so data stays local
+data/raw/*
+data/processed/*
+data/labels/*
+!data/raw/nyt/
+data/raw/nyt/*
+!**/.gitkeep
+
+# Demo outputs (synthetic data)
+results/demo/
+results/demo_prices/
+results/demo_news/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store

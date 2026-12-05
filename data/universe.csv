@@ -1,0 +1,78 @@
+series,market,sector,ticker,name,role,note
+US_index,US,index,^GSPC,S&P 500,index,
+EU_index,Europe,index,^STOXX,STOXX Europe 600,index,Yahoo history depth to confirm; fallback EXSA.DE (iShares STOXX 600 ETF)
+CN_index,China,index,510300.SS,CSI 300 (via Huatai-PineBridge CSI 300 ETF),index,Yahoo has no history for the index itself (000300.SS); the ETF tracks it
+HK_index,China,index,^HSI,Hang Seng Index,index,Benchmark for Hong Kong-listed Chinese stocks
+US_chips,US,ai_chips,NVDA,Nvidia,member,
+US_chips,US,ai_chips,AMD,Advanced Micro Devices,member,
+US_chips,US,ai_chips,AVGO,Broadcom,member,
+EU_chips,Europe,ai_chips,ASML.AS,ASML,member,
+EU_chips,Europe,ai_chips,ASM.AS,ASM International,member,
+EU_chips,Europe,ai_chips,IFX.DE,Infineon,member,
+CN_chips,China,ai_chips,0981.HK,SMIC,member,Hong Kong line (Shanghai STAR line only since 2020)
+CN_chips,China,ai_chips,1347.HK,Hua Hong Semiconductor,member,
+CN_chips,China,ai_chips,002371.SZ,Naura Technology,member,
+US_software,US,software,MSFT,Microsoft,member,
+US_software,US,software,ORCL,Oracle,member,
+US_software,US,software,CRM,Salesforce,member,
+EU_software,Europe,software,SAP.DE,SAP,member,
+EU_software,Europe,software,DSY.PA,Dassault Systemes,member,
+EU_software,Europe,software,SGE.L,Sage Group,member,
+CN_software,China,software,0268.HK,Kingdee,member,
+CN_software,China,software,3888.HK,Kingsoft,member,
+CN_software,China,software,600588.SS,Yonyou Network,member,
+US_defence,US,defence,LMT,Lockheed Martin,member,
+US_defence,US,defence,NOC,Northrop Grumman,member,
+US_defence,US,defence,GD,General Dynamics,member,
+EU_defence,Europe,defence,RHM.DE,Rheinmetall,member,
+EU_defence,Europe,defence,BA.L,BAE Systems,member,
+EU_defence,Europe,defence,HO.PA,Thales,member,
+CN_defence,China,defence,600893.SS,AECC Aviation Power,member,Check classification and history
+CN_defence,China,defence,000768.SZ,AVIC Xi'an Aircraft,member,Check classification and history
+CN_defence,China,defence,600150.SS,China CSSC Holdings,member,Shipbuilding incl. naval; check history
+US_autos,US,autos_ev,TSLA,Tesla,member,
+US_autos,US,autos_ev,GM,General Motors,member,
+US_autos,US,autos_ev,F,Ford,member,
+EU_autos,Europe,autos_ev,VOW3.DE,Volkswagen (pref.),member,
+EU_autos,Europe,autos_ev,BMW.DE,BMW,member,
+EU_autos,Europe,autos_ev,MBG.DE,Mercedes-Benz Group,member,Formerly Daimler; check history continues under new ticker
+CN_autos,China,autos_ev,1211.HK,BYD,member,
+CN_autos,China,autos_ev,0175.HK,Geely Automobile,member,
+CN_autos,China,autos_ev,2333.HK,Great Wall Motor,member,
+US_energy,US,energy,XOM,ExxonMobil,member,
+US_energy,US,energy,CVX,Chevron,member,
+US_energy,US,energy,COP,ConocoPhillips,member,
+EU_energy,Europe,energy,SHEL.L,Shell,member,London line renamed in 2022; check history continues
+EU_energy,Europe,energy,TTE.PA,TotalEnergies,member,
+EU_energy,Europe,energy,BP.L,BP,member,
+CN_energy,China,energy,0857.HK,PetroChina,member,
+CN_energy,China,energy,0386.HK,Sinopec,member,
+CN_energy,China,energy,0883.HK,CNOOC,member,
+US_banks,US,banks,JPM,JPMorgan Chase,member,
+US_banks,US,banks,BAC,Bank of America,member,
+US_banks,US,banks,C,Citigroup,member,
+EU_banks,Europe,banks,HSBA.L,HSBC,member,
+EU_banks,Europe,banks,BNP.PA,BNP Paribas,member,
+EU_banks,Europe,banks,SAN.MC,Banco Santander,member,
+CN_banks,China,banks,1398.HK,ICBC,member,
+CN_banks,China,banks,0939.HK,China Construction Bank,member,
+CN_banks,China,banks,3988.HK,Bank of China,member,
+US_staples,US,staples,PG,Procter & Gamble,member,
+US_staples,US,staples,KO,Coca-Cola,member,
+US_staples,US,staples,PEP,PepsiCo,member,
+EU_staples,Europe,staples,NESN.SW,Nestle,member,
+EU_staples,Europe,staples,ULVR.L,Unilever,member,
+EU_staples,Europe,staples,BN.PA,Danone,member,
+CN_staples,China,staples,600887.SS,Yili,member,
+CN_staples,China,staples,603288.SS,Foshan Haitian Flavouring,member,
+CN_staples,China,staples,600519.SS,Kweichow Moutai,member,Premium spirits; check it behaves like a staple
+US_intraday,US,proxy,SPY,SPDR S&P 500 ETF,intraday_proxy,
+US_intraday,US,proxy,SMH,VanEck Semiconductor ETF,intraday_proxy,
+US_intraday,US,proxy,IGV,iShares Expanded Tech-Software ETF,intraday_proxy,
+US_intraday,US,proxy,ITA,iShares US Aerospace & Defense ETF,intraday_proxy,
+US_intraday,US,proxy,XLE,Energy Select Sector SPDR,intraday_proxy,
+US_intraday,US,proxy,XLF,Financial Select Sector SPDR,intraday_proxy,
+US_intraday,US,proxy,XLP,Consumer Staples Select Sector SPDR,intraday_proxy,
+US_intraday,US,proxy,ASML,ASML (Nasdaq line),intraday_proxy,European chips proxy during US hours
+US_intraday,US,proxy,FXI,iShares China Large-Cap ETF,intraday_proxy,China proxy during US hours
+US_intraday,US,proxy,KWEB,KraneShares CSI China Internet ETF,intraday_proxy,China tech proxy during US hours
